@@ -1,1 +1,5 @@
-Main Version
+<<<<<<< HEAD
+Hello from main
+=======
+Hello from feature
+>>>>>>> feature-login
